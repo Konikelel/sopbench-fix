@@ -65,28 +65,28 @@ default_data = {
             "name": "Mayo Clinic",
             "location": "Rochester",
             "service_type": "Health",
-            "availability": "Avaliable",
+            "availability": "Available",
             "appointments": []
         },
         "cleveland_clinic_ohio": {
             "name": "Cleveland Clinic",
             "location": "Ohio",
             "service_type": "Health",
-            "availability": "Avaliable",
+            "availability": "Available",
             "appointments": []
         },
         "johns_hopkins_baltimore": {
             "name": "John Hopkins",
             "location": "Baltimore",
             "service_type": "Dental",
-            "availability": "Unavaliable",
+            "availability": "Unavailable",
             "appointments": []
         },
         "kaiser_permanente_oakland": {
             "name": "Kaiser Permanente",
             "location": "Oakland",
             "service_type": "Pharmacy",
-            "availability": "Unavaliable",
+            "availability": "Unavailable",
             "appointments": []
         }
     },
